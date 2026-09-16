@@ -1,3 +1,10 @@
+Unreleased Changes
+------------------
+
+* Group ordered-set aggregates with their WITHIN GROUP clause and optional
+  OVER clause before resolving column aliases (issue700).
+
+
 Release 0.6.1 (Nov 01, 2026)
 ----------------------------
 
