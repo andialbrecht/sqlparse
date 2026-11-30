@@ -16,7 +16,7 @@
 >
 > Software Supply Chain Security: To minimize supply chain risks, I will retain control of the sqlparse project on PyPI and this GitHub repository. There are no plans to transfer ownership or grant publishing or commit access to third parties.
 >
-> After many years of maintaining sqlparse as a volunteer, I have decided to bring the project to a close. A more detailed explanation of this decision is available separately.
+> After many years of maintaining sqlparse as a volunteer, I have decided to bring the project to a close. A more detailed explanation of this decision is available in [this discussion](https://github.com/andialbrecht/sqlparse/discussions/945).
 >
 > THANKS TO ALL USERS AND CONTRIBUTORS!
 > I would like to thank everyone who has contributed to sqlparse over the years.
